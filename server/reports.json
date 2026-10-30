@@ -1,0 +1,242 @@
+[
+  {
+    "id": "rep_1791390616803_wston",
+    "timestamp": 1791390616803,
+    "hazardType": "Pothole",
+    "confidence": 0.534,
+    "bbox": [
+      0.788,
+      0.5339,
+      0.159,
+      0.1131
+    ],
+    "latitude": 12.9716,
+    "longitude": 79.1585,
+    "accuracy": 10,
+    "payloadSizeBytes": 209
+  },
+  {
+    "id": "rep_1791390537198_akng7",
+    "timestamp": 1791390537198,
+    "hazardType": "Pothole",
+    "confidence": 0.691,
+    "bbox": [
+      0.78,
+      0.7877,
+      0.2382,
+      0.1651
+    ],
+    "latitude": 12.9716,
+    "longitude": 79.1585,
+    "accuracy": 10,
+    "payloadSizeBytes": 209
+  },
+  {
+    "id": "rep_1791390220578_47eeb",
+    "timestamp": 1791390220578,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.972371,
+    "longitude": 79.161675,
+    "accuracy": 115,
+    "payloadSizeBytes": 205
+  },
+  {
+    "id": "rep_1791390220243_5islp",
+    "timestamp": 1791390220243,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.972371,
+    "longitude": 79.161675,
+    "accuracy": 115,
+    "payloadSizeBytes": 205
+  },
+  {
+    "id": "rep_1791390218722_t0e8s",
+    "timestamp": 1791390218722,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.972371,
+    "longitude": 79.161675,
+    "accuracy": 115,
+    "payloadSizeBytes": 205
+  },
+  {
+    "id": "rep_1791390059691_kk02b",
+    "timestamp": 1791390059691,
+    "hazardType": "Pothole",
+    "confidence": 0.374,
+    "bbox": [
+      0.9113,
+      0.5344,
+      0.1219,
+      0.0696
+    ],
+    "latitude": 12.972371,
+    "longitude": 79.161675,
+    "accuracy": 115,
+    "payloadSizeBytes": 216
+  },
+  {
+    "id": "rep_1791389895072_dl2rk",
+    "timestamp": 1791389895072,
+    "hazardType": "Pothole",
+    "confidence": 0.58,
+    "bbox": [
+      0.7133,
+      0.4907,
+      0.1628,
+      0.0984
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 210
+  },
+  {
+    "id": "rep_1791389888241_sok0s",
+    "timestamp": 1791389888241,
+    "hazardType": "Pothole",
+    "confidence": 0.631,
+    "bbox": [
+      0.7457,
+      0.666,
+      0.1981,
+      0.1136
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 210
+  },
+  {
+    "id": "rep_1791389886709_t6fkx",
+    "timestamp": 1791389886709,
+    "hazardType": "Pothole",
+    "confidence": 0.673,
+    "bbox": [
+      0.745,
+      0.6614,
+      0.1942,
+      0.1104
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 210
+  },
+  {
+    "id": "rep_1791389882466_cg8up",
+    "timestamp": 1791389882466,
+    "hazardType": "Pothole",
+    "confidence": 0.69,
+    "bbox": [
+      0.6997,
+      0.6039,
+      0.2014,
+      0.1189
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 210
+  },
+  {
+    "id": "rep_1791389853929_osud0",
+    "timestamp": 1791389853929,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 200
+  },
+  {
+    "id": "rep_1791389628972_qg95g",
+    "timestamp": 1791389628972,
+    "hazardType": "Pothole",
+    "confidence": 0.644,
+    "bbox": [
+      0.3577,
+      0.7091,
+      0.1454,
+      0.0904
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 211
+  },
+  {
+    "id": "rep_1791389833779_4ts6l",
+    "timestamp": 1791389833779,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 200
+  },
+  {
+    "id": "rep_verify",
+    "timestamp": 1791385138758,
+    "hazardType": "Pothole",
+    "confidence": 0.94,
+    "bbox": [
+      0.5,
+      0.6,
+      0.3,
+      0.2
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 184
+  },
+  {
+    "id": "rep_1791385047619_hb057",
+    "timestamp": 1791385047619,
+    "hazardType": "Pothole",
+    "confidence": 0.85,
+    "bbox": [
+      0.5,
+      0.6,
+      0.32,
+      0.18
+    ],
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "accuracy": 15,
+    "payloadSizeBytes": 200
+  }
+]

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --app-bg: #F8F9FA;
+    --card-bg: #FFFFFF;
+    --border-color: #E2E8F0;
+    --google-blue: #1A73E8;
+    --google-green: #1E8E3E;
+    --google-amber: #D97706;
+    --google-red: #D93025;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--app-bg);
+    color: #0F172A;
+    font-family: -apple-system, BlinkMacSystemFont, "Google Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow: hidden;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+/* Material Design 3 / Google Store Leaflet Map & Popup Styling */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  background-color: #F1F3F4 !important;
+  font-family: inherit;
+  z-index: 10;
+}
+
+.map-tiles-light {
+  filter: contrast(1.05) saturate(1.1) !important;
+}
+
+.map-tiles-dark {
+  filter: brightness(0.9) contrast(1.1) saturate(0.9) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04) !important;
+  color: #0F172A !important;
+  border-radius: 16px !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+
+.leaflet-popup-tip {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+}
+
+.leaflet-popup-close-button {
+  color: #64748B !important;
+  padding: 6px 8px !important;
+  font-size: 16px !important;
+}
+
+.leaflet-popup-close-button:hover {
+  color: #0F172A !important;
+}
+
+/* Custom Marker Styling */
+.custom-incident-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

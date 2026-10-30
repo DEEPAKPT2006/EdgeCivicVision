@@ -1,0 +1,9 @@
+{
+  "name": "edge-civic-vision-server",
+  "version": "1.0.0",
+  "description": "Backend API server for Edge Civic Vision Hazard Reports",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
